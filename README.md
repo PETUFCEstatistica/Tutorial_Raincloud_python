@@ -1,11 +1,20 @@
-Este projeto visa ensinar como utilizar o Raincloud plot a partir do artigo "referenciar o artigo"
 
-### Fazer hoje:
-    - criar um VENV para este projeto
-    - colocar o dataset do titanic
-    - adicionar as explicações sobre cada linhha de código
-
-### Objetivos desse projeto é:
-    divulgar o aartigo sobre o Raincloud plot 
     
 
+# Nome do Meu Projeto
+
+Uma breve descrição (1-2 frases) do que o projeto faz.
+
+## 📋 Pré-requisitos
+
+O que é necessário para rodar o projeto?
+* Python 3.8+
+* Pip
+
+## 🚀 Como Configurar / Instalar
+
+Um guia passo a passo de como instalar.
+
+1. Clone o repositório:
+   ```bash
+   git clone https://github.com/seu-usuario/meu-projeto.git
