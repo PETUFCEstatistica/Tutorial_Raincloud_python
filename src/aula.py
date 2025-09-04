@@ -46,8 +46,7 @@ ax=sns.boxplot( x = "age", y = "sex", data = titanic,
     showfliers=False,                           
     boxprops = {'facecolor':"none"},
 
-   
-
+)
 
 #ajustes esteticos gerais
 ax.tick_params(axis='y', labelsize=9)     
@@ -60,60 +59,6 @@ plt.tight_layout()
 plt.show()
 
 
-
-
-
-
-
-
-
-
-
-
-
-
-
 #salvar gráfico
 
 #plt.savefig("/home/kelvin/Área de trabalho/Kevin/PET/oficinas /Python_2025/Raincloud_python/docs/raincloud_plot_titanic.png", dpi=300, bbox_inches='tight')  #salva o gráfico
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
