@@ -17,4 +17,4 @@ Um guia passo a passo de como instalar.
 
 1. Clone o repositório:
    ```bash
-   git clone https://github.com/seu-usuario/meu-projeto.git
+   git clone https://github.com/PETUFCEstatistica/Tutorial_Raincloud_python
